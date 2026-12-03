@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Раяна</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Подключение JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Портфолио</a>
+            <nav class="site-nav">
+                <a href="index.html" class="nav-link active">главная</a>
+                <a href="about.html" class="nav-link">навыки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="home">
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">привет, я</p>
+                <h1 class="hero-title">Раяна</h1>
+                <p class="hero-subtitle">
+                    Учусь работать с компьютером, делать игры
+                    и собирать сайты. Начинала с основ — устройства
+                    компьютера и офисных программ, потом перешла
+                    к Scratch и сейчас осваиваю HTML и CSS.
+                </p>
+
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">сейчас</span>
+                        <span class="meta-value">учусь и практикуюсь</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">направления</span>
+                        <span class="meta-value">игры · веб</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="about.html" class="btn-primary">смотреть навыки →</a>
+                </div>
+            </div>
+
+            <div class="hero-photo-wrapper">
+                <div class="hero-photo-circle">
+                    <!-- Путь к твоему файлу аватара из папки images -->
+                    <img src="images/аватар-профиль-пользователя-иконка-481009942.webp" alt="Фото Раяны">
+                </div>
+                <span class="photo-caption">раяна</span>
+            </div>
+        </section>
+
+        <section class="home-block">
+            <p class="eyebrow">с чего я начинала</p>
+            <h2 class="block-title">Путь по шагам</h2>
+
+            <ol class="steps">
+                <li class="step">
+                    <span class="step-num">01</span>
+                    <div class="step-body">
+                        <h3 class="step-title">Компьютерная грамотность</h3>
+                        <p class="step-text">
+                            Разобралась с устройством компьютера, научилась
+                            работать с документами и офисными программами —
+                            Word, Excel, PowerPoint. Отдельно — работа с ИИ.
+                        </p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step-num">02</span>
+                    <div class="step-body">
+                        <h3 class="step-title">Scratch</h3>
+                        <p class="step-text">
+                            Сделала десять игр. Это был первый опыт
+                            программирования — логика, события, спрайты
+                            и то, как из простых блоков собирается
+                            работающая игра.
+                        </p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step-num">03</span>
+                    <div class="step-body">
+                        <h3 class="step-title">HTML и CSS</h3>
+                        <p class="step-text">
+                            Базовый уровень. Учусь верстать страницы —
+                            этот сайт собран именно так. Продолжаю
+                            разбираться в разметке и стилях.
+                        </p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="home-block">
+            <p class="eyebrow">коротко</p>
+            <h2 class="block-title">Что уже есть</h2>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/1.jpg" alt="Игры на Scratch">
+                    </div>
+                    <div class="feature-body">
+                        <span class="feature-num">10</span>
+                        <h3 class="feature-title">игр на Scratch</h3>
+                        <p class="feature-text">
+                            Серия собственных мини-игр в блочной среде:
+                            логика, события, спрайты и анимация.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/2.svg" alt="Навыки в работе">
+                    </div>
+                    <div class="feature-body">
+                        <span class="feature-num">5</span>
+                        <h3 class="feature-title">навыков в работе</h3>
+                        <p class="feature-text">
+                            Компьютерная грамотность, офисные программы,
+                            работа с ИИ, Scratch и вёрстка на HTML и CSS.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/3.jpg" alt="Направления — игры и веб">
+                    </div>
+                    <div class="feature-body">
+                        <span class="feature-num">2</span>
+                        <h3 class="feature-title">направления</h3>
+                        <p class="feature-text">
+                            Игры и веб. От мини-игр на Scratch
+                            до собственных страниц на HTML и CSS.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/4.png" alt="Сайт-портфолио">
+                    </div>
+                    <div class="feature-body">
+                        <span class="feature-num">1</span>
+                        <h3 class="feature-title">сайт — этот</h3>
+                        <p class="feature-text">
+                            Практика вёрстки: две страницы на HTML и CSS,
+                            которые вы сейчас и смотрите.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2024 Раяна</span>
+        <div class="footer-links">
+            <a href="about.html">навыки</a>
+        </div>
+    </footer>
+
+</body>
+</html>
